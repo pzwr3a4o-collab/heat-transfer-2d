@@ -1,0 +1,9 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "",
+  "repetitions": 3,
+  "timing": "median; includes solver allocation; excludes plotting and warmup"
+}
